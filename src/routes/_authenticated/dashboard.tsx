@@ -47,7 +47,7 @@ function Dashboard() {
           </div>
           <Link
             to="/apply"
-            className="px-4 py-2 bg-sss-navy text-white text-sm font-bold uppercase tracking-wide hover:bg-sss-navy-dark"
+            className="px-4 py-2 bg-sss-navy text-white text-sm font-bold uppercase tracking-wide hover:bg-sss-navy-dark rounded-full"
           >
             + New Application
           </Link>
